@@ -112,7 +112,7 @@ export default function App() {
           <R><p className="eyebrow">Hello, I’m</p></R>
           <R i={1}><h1><span>Sherrie May Borbon</span></h1></R>
           <R i={2}><p className="role">Aspiring Software Engineer</p></R>
-          <R i={3}><p className="intro">A fourth-year Computer Science student at National University Laguna building full-stack web and desktop applications for real campus needs.</p></R>
+          <R i={3}><p className="intro">A fourth-year Computer Science student at National University Laguna building full-stack web and desktop applications for real world needs.</p></R>
           <R i={4}><a className="btn pri" href="#projects">View projects</a><a className="btn" href="#contact">Get in touch</a></R>
           <R i={5} className="soc">{SOCIALS.map(s => <a key={s.label} href={s.url} target="_blank" rel="noopener noreferrer">{s.label}</a>)}</R>
         </div>
@@ -150,8 +150,13 @@ export default function App() {
       <Sec id="education" label="Education" title="Learning path">
         <div className="tl"><R className="glass">
           <div className="when">AUGUST 2023 – PRESENT</div><h3>BS Computer Science · NU Laguna</h3>
-          <p style={{ color: 'var(--m)' }}>Coursework spanning automata theory, algorithms, and software systems.</p>
+          <p style={{ color: 'var(--m)' }}>Coursework spanning database, automata theory, algorithms, and software systems.</p>
         </R></div>
+        <div className="tl"><R className="glass">
+          <div className="when">AUGUST 2021 – MAY 2023 </div><h3>Senior High School · Domingo Yu Chu National High School</h3>
+          <p style={{ color: 'var(--m)' }}>Completed STEM coursework emphasizing mathematics, science, research, and analytical problem-solving.</p>
+        </R></div>
+        
       </Sec>
 
       <Sec id="contact" label="Contact" title="Let’s build something.">
